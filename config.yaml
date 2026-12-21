@@ -1,0 +1,17 @@
+# Example configuration for the LightGCN baseline framework.
+# These are generic example values, not tuned parameters for any paper.
+dataset: example
+data_dir: data/example
+val_file: valid.txt      # use val.txt for datasets whose validation file is named val.txt
+
+embedding_dim: 64
+num_layers: 2
+learning_rate: 0.001
+batch_size: 2048
+batches_per_epoch: 200
+epochs: 50
+weight_decay: 0.0001
+seed: 42
+top_k: 20
+patience: 10
+eval_batch_size: 1024
